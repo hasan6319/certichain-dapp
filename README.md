@@ -10,7 +10,9 @@ Only a **keccak-256 fingerprint** of each document goes on-chain. The PDF never 
 |---|---|
 | **Live demo** | `https://<your-team>.vercel.app` ← _fill in after deploying_ |
 | **Network** | Ethereum Sepolia testnet |
-| **CredentialRegistry** | `0x…` ← _fill in after deploying_ · [Etherscan](https://sepolia.etherscan.io/address/0x) |
+| **CredentialRegistry** | `0x085F2C06fD09eA54A868ab189c67F055B996001f` · [View on Etherscan](https://sepolia.etherscan.io/address/0x085F2C06fD09eA54A868ab189c67F055B996001f) |
+| **Deployment tx** | [0x3752d397…b6ca](https://sepolia.etherscan.io/tx/0x3752d397bcdda08b423f708dfa1915666f8078fbb39db68772badb131e22b6ca) (block 12,276,581) |
+| **Admin / first issuer** | `0x3FDf749bD864EF3eC5D0165B269AA1393d847042` (Dept. of Computer Engineering) |
 | **Pitch deck** | `docs/PITCH_OUTLINE.md` (slides: link here) |
 
 ---

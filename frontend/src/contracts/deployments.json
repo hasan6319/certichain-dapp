@@ -4,5 +4,11 @@
     "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
     "deployBlock": 1,
     "deployedAt": "2026-12-05T07:20:03.725Z"
+  },
+  "11155111": {
+    "network": "sepolia",
+    "address": "0x085F2C06fD09eA54A868ab189c67F055B996001f",
+    "deployBlock": 12276581,
+    "deployedAt": "2026-12-05T15:00:00.000Z"
   }
 }
