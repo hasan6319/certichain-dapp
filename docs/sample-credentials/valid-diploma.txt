@@ -1,0 +1,4 @@
+CertiChain demo
+Bachelor of Engineering
+Student: Demo Student
+Issued: 2026

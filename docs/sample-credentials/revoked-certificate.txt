@@ -1,0 +1,4 @@
+CertiChain demo
+Workshop certificate
+Student: Demo Student
+Issued in error
